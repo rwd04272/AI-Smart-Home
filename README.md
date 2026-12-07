@@ -3,7 +3,7 @@
 > ESP32 두 대와 MIT App Inventor, Google Gemini API로 만든 **대화형 스마트홈 모형**입니다.
 > "거실불 보라색으로", "방불은 크리스마스 분위기로"처럼 말하면 AI가 현재 센서 상태를 보고 판단해 조명·창문·팬을 제어합니다.
 
-캡스톤디자인 · AI 프로젝트 과목 (2026년)
+캡스톤디자인 · AI 프로젝트 과목 (2026년 2학기)
 
 | 완성 모형 | AI 채팅으로 조명 제어 | 링마다 다른 색·효과 |
 |:---:|:---:|:---:|
@@ -53,6 +53,12 @@
 | 명령 | LED1 | LED2 | LED3 | LED4 | LED5 |
 |---|---|---|---|---|---|
 | 공간 | 현관 | 거실 | 방 | 복도 | 화장실 |
+
+## 🔧 회로도
+
+![circuit](docs/images/circuit.png)
+
+Fritzing 원본: [`docs/AI_Smart_Home_final.fzz`](docs/AI_Smart_Home_final.fzz) — Fritzing에서 열면 부품과 배선을 확대해 볼 수 있습니다.
 
 ## 🔌 하드웨어 핀맵
 
@@ -107,7 +113,9 @@ AI-Smart-Home/
 │   ├── BoardA/BoardA.ino     # 센서·TFT·자동화·Bluetooth
 │   └── BoardB/BoardB.ino     # 링 조명·서보·팬·부저
 ├── app/AI_Smart_Home.aia     # App Inventor 프로젝트 (API 키는 비워 둠)
-└── docs/images/              # 구성도·사진
+└── docs/
+    ├── AI_Smart_Home_final.fzz   # Fritzing 회로도 원본
+    └── images/               # 회로도·구성도·사진
 ```
 
 ## 🚀 실행 방법
