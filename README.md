@@ -9,8 +9,6 @@
 |:---:|:---:|:---:|
 | <img src="docs/images/model_front.jpg" width="260"> | <img src="docs/images/demo_chat.jpg" width="150"> | <img src="docs/images/demo_lights.jpg" width="210"> |
 
-<!-- 시연 영상이 생기면 아래 줄의 주석을 풀고 링크를 넣으세요 -->
-<!-- ▶ **시연 영상**: [YouTube 링크](https://youtu.be/...) -->
 
 ---
 
