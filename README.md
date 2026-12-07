@@ -58,7 +58,7 @@
 
 ![circuit](docs/images/circuit.png)
 
-Fritzing 원본: [`docs/AI_Smart_Home_final.fzz`](docs/AI_Smart_Home_final.fzz) — Fritzing에서 열면 부품과 배선을 확대해 볼 수 있습니다.
+Fritzing 원본: [`docs/AI_Smart_Home.fzz`](docs/AI_Smart_Home.fzz) — Fritzing에서 열면 부품과 배선을 확대해 볼 수 있습니다.
 
 ## 🔌 하드웨어 핀맵
 
